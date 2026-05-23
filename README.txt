@@ -1,5 +1,5 @@
 Bubble Shooter Game with More Features
-BY: Mohamed Saleh and Mazen Wagdy
+BY: Rajesh & Team
 
 
 App on slideme Market
